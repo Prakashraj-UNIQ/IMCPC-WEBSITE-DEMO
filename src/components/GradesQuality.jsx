@@ -34,7 +34,7 @@ const QualityGrades = () => {
   ];
 
   return (
-    <div className="bg-white py-20 font-sans text-slate-800 mt-20">
+    <div className="bg-white py-20 font-sans text-slate-800 mt-5">
 
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -58,7 +58,7 @@ const QualityGrades = () => {
               <div className="p-3 bg-emerald-100 rounded-lg text-emerald-700">
                 <Layers size={24} />
               </div>
-              <h3 className="text-2xl font-bold text-emerald-900">Primary Grades</h3>
+              <h3 className="text-2xl font-serif font-bold text-emerald-900">Primary Grades</h3>
             </div>
             
             <div className="space-y-4">
@@ -80,7 +80,7 @@ const QualityGrades = () => {
               <div className="p-3 bg-blue-100 rounded-lg text-blue-700">
                 <CheckCircle2 size={24} />
               </div>
-              <h3 className="text-2xl font-bold text-slate-900">Quality Parameters</h3>
+              <h3 className="text-2xl font-serif font-bold text-slate-900">Quality Parameters</h3>
             </div>
 
             <ul className="space-y-5">
@@ -97,7 +97,7 @@ const QualityGrades = () => {
             {/* Visual Decoration for Moisture */}
             <div className="mt-10 p-4 bg-white rounded-xl border border-slate-200 flex items-center gap-4 opacity-80">
               <Droplets className="text-blue-500" />
-              <div className="text-sm text-slate-500">
+              <div className="text-sm text-black">
                 Strict moisture control prevents fungal growth and preserves essential oils.
               </div>
             </div>

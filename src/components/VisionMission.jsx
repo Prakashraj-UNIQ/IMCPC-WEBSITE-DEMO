@@ -20,7 +20,7 @@ export default function VisionMissionSection () {
           />
           {/* Right Content */}
           <div className="flex flex-col justify-center gap-6">
-            <h2 className="text-4xl font-bold text-emerald-600">Vision</h2>
+            <h2 className="text-4xl font-serif font-bold text-emerald-600">Vision</h2>
             <p className="text-lg text-stone-700">
               To become Kerala's most reliable and farmer-centric cardamom producer company, promoting traditional cultivation practices and ensuring global recognition for Idukki’s premium cardamom.
             </p>
@@ -54,7 +54,7 @@ export default function VisionMissionSection () {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
           {/* Left Content */}
           <div className="flex flex-col justify-center gap-6 order-2 md:order-1">
-            <h2 className="text-4xl font-bold text-emerald-600">Mission</h2>
+            <h2 className="text-4xl font-serif font-bold text-emerald-600">Mission</h2>
             <ul className="space-y-2 text-stone-700 text-lg">
               <li className="flex items-center gap-2">
                 <span className="text-emerald-600 font-bold text-xl">–</span>

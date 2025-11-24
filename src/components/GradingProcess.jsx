@@ -91,7 +91,7 @@ const CardamomGrading = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-stone-50 font-sans text-stone-800">
+    <div className="min-h-screen bg-white font-sans text-stone-800">
       
 
       {/* --- The Grading Matrix (Interactive) --- */}
@@ -99,7 +99,7 @@ const CardamomGrading = () => {
         <div className="bg-white rounded-2xl shadow-xl border border-stone-100 overflow-hidden flex flex-col md:flex-row">
           
           {/* Left: Grade Selector */}
-          <div className="md:w-1/3 bg-stone-100 p-6 md:p-8 flex flex-col gap-4 border-r border-stone-200">
+          <div className="md:w-1/3 bg-emerald-50 p-6 md:p-8 flex flex-col gap-4 border-r border-stone-200">
             <h3 className="text-xl font-bold text-emerald-900 mb-2">Select Grade Size</h3>
             <p className="text-sm text-stone-500 mb-4">Click to view specifications</p>
             
@@ -192,7 +192,7 @@ const CardamomGrading = () => {
                   <h4 className="text-lg font-bold text-stone-800 mb-2 group-hover:text-emerald-700 transition-colors">
                     {step.title}
                   </h4>
-                  <p className="text-sm text-stone-500 leading-relaxed px-2">
+                  <p className="text-sm text-black leading-relaxed px-2">
                     {step.desc}
                   </p>
                 </div>

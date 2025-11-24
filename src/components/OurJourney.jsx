@@ -22,7 +22,7 @@ export default function OurJourney (){
                 </div>
 
                 <h2
-                    className="text-4xl mt-15 font-bold text-center  text-emerald-950 "
+                    className="text-4xl mt-15 font-serif font-bold text-center  text-emerald-950 "
 
                 >
                     Our Journey

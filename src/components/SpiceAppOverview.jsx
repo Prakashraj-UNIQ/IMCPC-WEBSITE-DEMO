@@ -24,7 +24,7 @@ const SpiceAppOverview = forwardRef((props, ref) => {
       id="auctions"
       ref={ref}
       // COLOR CHANGE: Switched to a light, clean green background
-      className="py-24 w-full bg-lime-50 text-emerald-950" 
+      className="py-24 w-full bg-emerald-50 text-emerald-950" 
     >
       <div className="mx-auto px-4 sm:px-10 lg:px-20 max-w-7xl">
         {/* Section Header */}
